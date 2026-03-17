@@ -28,33 +28,34 @@ Papers in refereed journals:
 * 2025
   *BondMatcher: H-Bond Stability Analysis in Molecular Systems*,
   T. Daniel, M. Olejniczak, J. Tierny:
-  [arXiv](https://arxiv.org/abs/2504.03205)
-  [IEEE TVCG](https://ieeexplore.ieee.org/document/11298486)
-  [code](https://github.com/thom-dani/BondMatcher)
+  IEEE TVCG, 32(1), 999 (2026), 
+  [arXiv](https://arxiv.org/abs/2504.03205), 
+  [IEEE TVCG](https://ieeexplore.ieee.org/document/11298486), 
+  [code](https://github.com/thom-dani/BondMatcher), 
   [data - availability and description](https://github.com/thom-dani/BondMatcher?tab=readme-ov-file#downloading-the-database)
 
 
 * 2024
   *Interoperable Workflows by Exchanging Grid-Based Data between Quantum-Chemical Program Packages*,
   K. Focke, M. De Santis, M. Wolter, J. A. Martinez B, V. Vallet, A. S. P. Gomes, M. Olejniczak, C. R. Jacob:
-  J. Chem. Phys., 160, 162503 (2024),
-  [arXiv](https://arxiv.org/abs/2401.17925)
+  J. Chem. Phys., 160, 162503 (2024), 
+  [arXiv](https://arxiv.org/abs/2401.17925), 
   [J. Chem. Phys.](https://doi.org/10.1063/5.0201701)
 
 * 2023
   *Topological data analysis of vortices in the magnetically-induced current density in LiH molecule*,
   M. Olejniczak, J. Tierny:
-  Phys. Chem. Chem. Phys. 25, 5942 (2023),
-  [arXiv](https://arxiv.org/abs/2212.08690),
-  [Phys. Chem. Chem. Phys.](https://doi.org/10.1039/D2CP05893F)
+  Phys. Chem. Chem. Phys. 25, 5942 (2023), 
+  [arXiv](https://arxiv.org/abs/2212.08690), 
+  [Phys. Chem. Chem. Phys.](https://doi.org/10.1039/D2CP05893F), 
   [data on Zenodo](https://zenodo.org/record/7446735#.Y9PULNKE4XU)
 
 * 2021
   *Relativistic frozen density embedding calculations of solvent effects on the nuclear magnetic resonance shielding constants of transition metal nuclei*,
   M. Olejniczak, A. Antušek, M. Jaszuński:
-  Int. J. Quantum Chem. 121 (22), e26789 (2021),
-  [arXiv](https://arxiv.org/abs/2106.00763),
-  [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/10.1002/qua.26789),
+  Int. J. Quantum Chem. 121 (22), e26789 (2021), 
+  [arXiv](https://arxiv.org/abs/2106.00763), 
+  [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/10.1002/qua.26789), 
   [data on Zenodo](https://zenodo.org/record/4883729#.YRjKoHXnhH4)
 
 * 2020 
@@ -67,18 +68,18 @@ Papers in refereed journals:
 * 2020
   *Investigating solvent effects on the magnetic properties of molybdate ions (MoO2-4) with relativistic embedding*, 
   L. Halbert, M. Olejniczak, V. Vallet, A. Severo Pereira Gomes: 
-  Int. J. Quantum Chem. 120 (21), e26207 (2020),
+  Int. J. Quantum Chem. 120 (21), e26207 (2020), 
   [arXiv](https://arxiv.org/abs/1912.06192), 
   [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/abs/10.1002/qua.26207)
 
 * 2019 
   *A Topological Data Analysis Perspective on Non-Covalent Interactions in Relativistic Calculations*, 
   M. Olejniczak, A. Severo Pereira Gomes, J. Tierny:
-  Int. J. Quantum Chem. 120 (8), e26133 (2019), 
-  [About](../research/published/tda_rho_ijqc2019), 
+  Int. J. Quantum Chem. 120 (8), e26133 (2019),  
+  [About](../research/published/tda_rho_ijqc2019),  
   [arXiv](https://arxiv.org/abs/1908.00911), 
   [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/10.1002/qua.26133),  
-  [data on Zenodo](https://zenodo.org/record/3358788#.XhIEz9-E45k);
+  [data on Zenodo](https://zenodo.org/record/3358788#.XhIEz9-E45k); 
   [cover image](https://onlinelibrary.wiley.com/doi/abs/10.1002/qua.26199): Int. J. Quantum Chem. 120 (8), e26199
 
 * 2018 *NMR shielding constants in group 15 trifluorides*, 
@@ -147,12 +148,9 @@ Papers in refereed journals:
 
 [//]: # PAPERS IN CONFERENCE PROCEEDINGS
 [//]: # 
-[//]: # 
 [//]: # PAPERS IN NON-REFEREED JOURNALS
 [//]: # 
 [//]: # PAPERS IN WORKSHOP PROCEEDINGS
-[//]: # 
-[//]: # CHAPTERS IN BOOKS
 [//]: # 
 [//]: # CONFERENCE PROCEEDINGS: EDITORIALS
 [//]: # 
