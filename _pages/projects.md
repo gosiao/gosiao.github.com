@@ -1,13 +1,18 @@
 ---
 layout: archive
+title: "Projects"
 permalink: /projects/
-title: ""
 author_profile: false
 ---
 
-## Writing
+## Academic projects
 
 [Scientific publications](publications.md)
+
+
+## Writing
+
+[Books](books.md)
 
 [Short essays](short.md)
 
@@ -31,5 +36,6 @@ author_profile: false
 ## Learning
 
 
+## Other projects
 
 

@@ -1,39 +1,28 @@
 ---
 permalink: /
-layout: single
 title: ""
-author_profile: false
+author_profile: true
+redirect_from: 
+  - /about/
+  - /about.html
 ---
 
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<style>
-img {
-  display: block;
-  border-radius: 3px;
-  margin-left: auto;
-  margin-right: auto;
-}
-</style>
-</head>
-<body>
+# About
 
-<img src="{{site.baseurl}}/assets/images/profile_pics/profile.jpg" alt="" style="width: 65%;" align="middle">
+This site is currently hosting
 
-</body>
-</html>
+* updates on my academic research, focusing on quantum chemistry and data science;
+
+* my writing, primarily on the topics concerning knowledge work, and work as a software developer;
+
+* links to other scientific and non-scientific projects, events, and initiatives that I am currently involved in;
+
+* and various other topics
 
 <br>
 
+# News
 
-Hi! I'm Gosia.
-
-I'm a researcher with interests in quantum chemistry and data science. 
-Here I keep track of scientific and non-scientific projects and occasionally I blog about various scientific initiatives, books, and technicalities.
-
-
-<br>
-
-This page is licensed under a [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/), powered by [Jekyll](https://jekyllrb.com/), inspired by [AcademicPages](https://github.com/academicpages/academicpages.github.io) (a fork of [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/)), and hosted on [GitHub](https://github.com/gosiao/gosiao.github.com) thanks to [GitHub Pages](https://pages.github.com/).
+Sign up for my [newsletter](link), where I share weekly updates on my scientific and non-scientific projects. 
+I also welcome comments and emails - please see the contact information page: [link](link).
 
