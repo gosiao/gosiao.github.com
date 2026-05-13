@@ -25,4 +25,5 @@ This site is currently hosting
 
 Sign up for my [newsletter](link), where I share weekly updates on my scientific and non-scientific projects. 
 I also welcome comments and emails - please see the contact information page: [link](link).
+Are you iInterested in working with me? Check my [consultancy offer](consultancy.md).
 
