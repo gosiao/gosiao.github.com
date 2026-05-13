@@ -8,12 +8,20 @@ author_profile: false
 
 ## Academic publishing
 
-In preparation:
+### In preparation:
+
+Books:
 
 * 2026
   *Topological Data Analysis for Quantum Chemistry Practices*, M. Olejniczak, J. Tierny:
   a book, to be published by John Wiley & Sons, Inc., Hoboken, New Jersey.
 
+* 2026
+  *Quantum Chemistry Topology (QCT): principles and practices*, M. Olejniczak:
+  a book, to be published by XXX
+
+
+### Published work
 
 Book chapters:
 
@@ -22,6 +30,7 @@ Book chapters:
   M. Olejniczak, V. Vallet, A. S. P. Gomes:
   Comprehensive Computational Chemistry, Volume 3, 129--154 (2024),
   [link to publisher site](https://www.sciencedirect.com/science/article/abs/pii/B9780128219782000994?via%3Dihub)
+
 
 Papers in refereed journals:
 
@@ -33,7 +42,6 @@ Papers in refereed journals:
   [IEEE TVCG](https://ieeexplore.ieee.org/document/11298486), 
   [code](https://github.com/thom-dani/BondMatcher), 
   [data - availability and description](https://github.com/thom-dani/BondMatcher?tab=readme-ov-file#downloading-the-database)
-
 
 * 2024
   *Interoperable Workflows by Exchanging Grid-Based Data between Quantum-Chemical Program Packages*,
@@ -159,5 +167,12 @@ Papers in refereed journals:
 [//]: # POSTERS
 [//]: # 
 [//]: # FEATURED WRITINGS AND WORKS
+
+
+## Other publications
+
+* Preprints of some of my research work: [link](link)
+
+* Non-academic texts: [books](books.md) and [other texts](link)
 
 

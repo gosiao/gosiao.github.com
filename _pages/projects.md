@@ -5,19 +5,15 @@ permalink: /projects/
 author_profile: false
 ---
 
-## Academic projects
+## Writing
 
 [Scientific publications](publications.md)
-
-
-## Writing
 
 [Books](books.md)
 
 [Short essays](short.md)
 
 [//]: [Data stories](data.md)
-
 
 ## Coding
 
@@ -35,6 +31,7 @@ author_profile: false
 
 ## Learning
 
+## Reading
 
 ## Other projects
 
