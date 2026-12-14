@@ -9,4 +9,4 @@ description: "Resources · Gosia Olejniczak"
 
 ## Fortran
 
-  * [A comprehensive list of resources on fortranwiki](http://fortranwiki.org/fortran/show/HomePage)
+  * [A comprehensive list of resources on fortranwiki](https://fortranwiki.org/fortran/show/HomePage)

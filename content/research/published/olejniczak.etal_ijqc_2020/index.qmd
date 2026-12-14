@@ -1,11 +1,12 @@
 ---
 title: "A Topological Data Analysis Perspective on Non-Covalent Interactions in Relativistic Calculations"
+shorttitle: "Topology of non-covalent interactions"
 description: "A Topological Data Analysis Perspective on Non-Covalent Interactions in Relativistic Calculations · Gosia Olejniczak"
 ---
 
 ![Topological analysis of non-covalent interactions in gold complexes](/assets/images/interactions.webp){fig-alt="Topological analysis of non-covalent interactions in gold complexes"}
 
-**full paper** ([arXiv](https://arxiv.org/abs/1908.00911), [IJQC](https://onlinelibrary.wiley.com/doi/10.1002/qua.26133)), **data** ([zenodo](https://zenodo.org/record/3358788#.XhIEz9-E45k))
+**full paper** ([arXiv](https://arxiv.org/abs/1908.00911), [IJQC](https://onlinelibrary.wiley.com/doi/10.1002/qua.26133)), **data** ([zenodo](https://doi.org/10.5281/zenodo.3358788))
 
 ## About
 

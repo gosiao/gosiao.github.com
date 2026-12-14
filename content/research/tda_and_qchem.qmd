@@ -22,7 +22,7 @@ description: "Topology and quantum chemistry · Gosia Olejniczak"
   Phys. Chem. Chem. Phys. 25, 5942 (2023),
   [arXiv](https://arxiv.org/abs/2212.08690),
   [Phys. Chem. Chem. Phys.](https://doi.org/10.1039/D2CP05893F),
-  [data on Zenodo](https://zenodo.org/record/7446735#.Y9PULNKE4XU)
+  [data on Zenodo](https://doi.org/10.5281/zenodo.7446735)
 
 * 2019
   *A Topological Data Analysis Perspective on Non-Covalent Interactions in Relativistic Calculations*,
@@ -31,7 +31,7 @@ description: "Topology and quantum chemistry · Gosia Olejniczak"
   [About](/research/published/olejniczak.etal_ijqc_2020/),
   [arXiv](https://arxiv.org/abs/1908.00911),
   [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/10.1002/qua.26133),
-  [data on Zenodo](https://zenodo.org/record/3358788#.XhIEz9-E45k);
+  [data on Zenodo](https://doi.org/10.5281/zenodo.3358788);
   [cover image](https://onlinelibrary.wiley.com/doi/abs/10.1002/qua.26199): Int. J. Quantum Chem. 120 (8), e26199
 
-*Project funded by the [National Science Center](https://ncn.gov.pl/?language=en), grant number 2020/38/E/ST4/00614*
+*Project funded by the [National Science Center](https://www.ncn.gov.pl/en), grant number 2020/38/E/ST4/00614*

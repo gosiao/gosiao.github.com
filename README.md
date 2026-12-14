@@ -8,7 +8,7 @@ This page is licensed under a [Creative Commons Attribution 4.0 International li
 From the repository root, create a local environment once and run the preview.
 
 ```sh
-CONDA_PKGS_DIRS="$PWD/.conda-pkgs" conda env create -p "$PWD/.conda-env" -f environment.yml
+CONDA_PKGS_DIRS="$PWD/.conda-pkgs" conda create --override-channels -c conda-forge -p "$PWD/.conda-env" --file environment.yml
 conda run -p "$PWD/.conda-env" python build.py
 conda run -p "$PWD/.conda-env" python -m http.server 48127 --bind 127.0.0.1 --directory _site
 ```

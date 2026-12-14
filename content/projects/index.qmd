@@ -9,9 +9,9 @@ description: "Projects · Gosia Olejniczak"
 
 [Futuchem](/research/futuchem.html){.topic}
 
-## Other projects
+[//]: ## Other projects
 
-Soon
+[//]: Soon
 
 [//]: ## Writing
 [//]: 

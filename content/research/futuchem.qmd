@@ -3,4 +3,6 @@ title: "FUTUCHEM"
 description: "FUTUCHEM · Gosia Olejniczak"
 ---
 
-Soon
+[Pilot research projects](/research/#pilot-research-projects) · [News](/news/)
+
+[//]: Soon

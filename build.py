@@ -31,20 +31,36 @@ def build():
         for image in (ROOT / "assets/images").glob("*.webp"):
             (assets / "images").mkdir(exist_ok=True)
             shutil.copy2(image, assets / "images")
+        # List only content pages, never aliases, notebooks or draft sources.
+        entries = []
+        for html in sorted(output.rglob("*.html")):
+            path = html.relative_to(output).as_posix().removesuffix("index.html")
+            entries.append(f"  <url><loc>https://gosiao.github.io/{escape(path)}</loc></url>")
+        (output / "sitemap.xml").write_text(
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            + "\n".join(entries) + "\n</urlset>\n", encoding="utf-8")
+        (output / "robots.txt").write_text(
+            "User-agent: *\nAllow: /\nSitemap: https://gosiao.github.io/sitemap.xml\n",
+            encoding="utf-8")
         for line in (ROOT / "redirects.txt").read_text().splitlines():
             if not line.strip() or line.startswith("#"):
                 continue
             path, url = line.split()
+            if Path(path).is_absolute() or ".." in Path(path).parts or not path.endswith(".html"):
+                raise ValueError(f"Invalid redirect file: {path}")
+            local = url.startswith("/") and not url.startswith("//") and "\\" not in url
+            if not local and url != "https://gosiao.substack.com/":
+                raise ValueError(f"Unexpected external redirect: {url}")
             page = output / path
             page.parent.mkdir(parents=True, exist_ok=True)
             link = escape(url, quote=True)
             with page.open("x", encoding="utf-8") as file:
-                file.write(f'<!doctype html><html lang="en"><meta charset="utf-8">'
+                file.write(f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">'
                            f'<meta name="viewport" content="width=device-width,initial-scale=1">'
                            f'<title>Page moved · Gosia Olejniczak</title>'
                            f'<meta http-equiv="refresh" content="0;url={link}">'
                            f'<link rel="canonical" href="{link}">'
-                           f'<p><a href="{link}">Continue to {link}</a></p></html>')
+                           f'</head><body><main><h1>Page moved</h1><p><a href="{link}">Continue to {link}</a></p></main></body></html>')
         (output / ".nojekyll").touch()
         if SITE.exists():
             if not (SITE / ".nojekyll").is_file():
