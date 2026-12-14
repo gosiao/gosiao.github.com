@@ -62,40 +62,28 @@ yandex_site_verification :
 author:
   name             : ""
   avatar           : "profile.jpg"
-  bio              : "I am a researcher with interests in quantum chemistry and data science. I also write about various topics concerning knowledge work, and work as a software developer. I read a lot and do art, which I sometimes bundle into my side projects."
-#  pronouns         : "she/her"  
-#  location         : ""
-#  employer         :
+  bio              : "I am a researcher with interests in quantum chemistry and data science. I also write about various topics concerning knowledge work, digital ethics, and work as a software developer. I read a lot and do art, which I sometimes bundle into my side projects."
+  pronouns         : "she/her"  
 #  email            : "gosia.olejniczak [at] gmail.com"
-#  researchgate     :  "https://www.researchgate.net/profile/Matgorzata_Olejniczak"
-  github           : "gosiao"
-#  instagram        :
 #  linkedin         :
-#  pinterest        :
-#  stackoverflow    : # http://stackoverflow.com/users/123456/username
-#  twitter          : "_gosiao"
-#  vine             :
-#  weibo            :
-#  xing             :
-#  youtube          :
-#  wikipedia        :
 #
+# Developer websites
+  github           : "gosiao"
+#  gitlab           : "gosia"
 #
 # Academic websites
-#  academia         : # URL
   arxiv            : "https://arxiv.org/a/olejniczak_m_1.html"
   googlescholar    : "https://scholar.google.com/citations?user=dkW7eo0AAAAJ&hl=pl"
-#  inspire-hep      : # URL
-#  impactstory      : # URL
   orcid            : "https://orcid.org/0000-0002-8370-9570"
-#  semantic         : # URL
-#  ssrn             : # URL
-#  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-#  researchgate     : # URL
-#  scopus           : # URL
+#  researchgate     :  "https://www.researchgate.net/profile/Matgorzata_Olejniczak"
 #  zotero           : # URL
-
-
+#
+#
+# Other websites
+  substack          : "https://gosiao.substack.com/"
+#  etsy              : "todo"
+#  behance           : "todo"
+ 
 
 
 # Publication Category - The following the list of publication categories and their headings

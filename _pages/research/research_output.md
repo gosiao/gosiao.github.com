@@ -1,29 +1,33 @@
 ---
 layout: archive
-permalink: /publications/
+permalink: /research/research_output
 title: ""
 author_profile: false
 ---
 
-
 ## Academic publishing
 
-### In preparation:
+### In preparation
 
-Books:
+#### Books
 
-* 2026
+* 2027
   *Topological Data Analysis for Quantum Chemistry Practices*, M. Olejniczak, J. Tierny:
   a book, to be published by John Wiley & Sons, Inc., Hoboken, New Jersey.
 
-* 2026
+* 2027
   *Quantum Chemistry Topology (QCT): principles and practices*, M. Olejniczak:
-  a book, to be published by XXX
+  a book, to be published
+
+[//]: #### Preprints
+[//]: 
+[//]: Topological robustness of a chemical bond and a molecular structure., M. Olejniczak
+[//]: AR0-AR12, M. Olejniczak
 
 
 ### Published work
 
-Book chapters:
+#### Book chapters
 
 * 2024
   *Modeling Environment Effects on Heavy-Element Compounds*,
@@ -32,7 +36,7 @@ Book chapters:
   [link to publisher site](https://www.sciencedirect.com/science/article/abs/pii/B9780128219782000994?via%3Dihub)
 
 
-Papers in refereed journals:
+#### Papers in refereed journals
 
 * 2025
   *BondMatcher: H-Bond Stability Analysis in Molecular Systems*,
@@ -169,10 +173,10 @@ Papers in refereed journals:
 [//]: # FEATURED WRITINGS AND WORKS
 
 
-## Other publications
-
-* Preprints of some of my research work: [link](link)
-
-* Non-academic texts: [books](books.md) and [other texts](link)
+[//]: ## Other publications
+[//]: 
+[//]: * Preprints of some of my research work: [link](link)
+[//]: 
+[//]: * Non-academic texts: [books](books.md) and [other texts](link)
 
 
