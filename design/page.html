@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title$ · Gosia Olejniczak</title>
+<meta name="description" content="$description$">
+<link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header>
+  <a class="name" href="/">Gosia Olejniczak</a>
+  <nav aria-label="Main">
+    <a href="/research/">Research</a>
+    <a href="/research/research_output.html">Publications</a>
+    <a href="/projects/">Projects</a>
+    <a href="/links/">Resources</a>
+    <a href="https://gosiao.substack.com/">Substack ↗</a>
+  </nav>
+</header>
+<main id="content"$if(home)$ class="home"$endif$>
+$if(home)$
+  <aside>
+    <img src="/assets/images/profile.webp" width="190" height="190" alt="Gosia Olejniczak">
+    <a href="https://orcid.org/0000-0002-8370-9570">ORCID profile ↗</a>
+  </aside>
+$endif$
+  <article$if(publications)$ class="publications"$endif$>
+    <h1>$title$</h1>
+    $body$
+  </article>
+</main>
+<footer>
+  <span>Gosia Olejniczak</span>
+  <a href="https://gosiao.substack.com/">Essays on knowledge work ↗</a>
+</footer>
+</body>
+</html>

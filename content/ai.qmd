@@ -1,0 +1,12 @@
+---
+title: "AI usage"
+description: "AI usage · Gosia Olejniczak"
+---
+
+This is how I use LLM tools (*last update: May 5th, 2026*):
+
+- Writing:
+
+- Research:
+
+- Programming:

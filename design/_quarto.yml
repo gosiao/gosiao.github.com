@@ -1,0 +1,15 @@
+project:
+  type: default
+  output-dir: _site
+format:
+  html:
+    theme: none
+    template: page.html
+    minimal: true
+    toc: false
+    anchor-sections: false
+    section-divs: false
+    html-math-method: plain
+execute:
+  enabled: false
+lang: en
