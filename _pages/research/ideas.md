@@ -7,7 +7,7 @@ author_profile: false
 
 <br>
 
-* M. Olejniczak, title, [arXiv](link)
+Soon
 
 <br>
 
