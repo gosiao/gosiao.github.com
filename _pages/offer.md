@@ -15,7 +15,9 @@ I combine my research experience in computational chemistry with DevOps-style me
 I believe meaningful work starts with a good mindset, strategy and preparation.
 
 You can read more about my approach [here](link), and explore recent [use cases](#usecases).
+{% comment %}
 [//]: and [testimonials](#testimonials).
+{% endcomment %}
 If you want to transform your research environment with me as your guide, check [how we can work together](#offer-all). 
 
 
@@ -23,17 +25,20 @@ If you want to transform your research environment with me as your guide, check 
 
 Soon
 
+{% comment %}
 [//]: ## <a id="usecase-lit-data"></a> Extracting data from scientific literature
 [//]: 
 [//]: ## <a id="usecase-lit-data"></a> Extracting data from scientific literature
 [//]: 
 [//]: ## <a id="usecase-compchem"></a> Orchestrating data-intensive computational chemistry research
+{% endcomment %}
 
 
 # <a id="storytelling"></a> Storytelling in science
 
 Soon
 
+{% comment %}
 [//]:Your research is telling a story. Make it an impactful one.
 [//]:
 [//]:Your efforts matter. 
@@ -54,12 +59,14 @@ Soon
 [//]:* [Critical thinking - filtering inputs through your brain]()
 [//]:* [Rediscovering craft in academic research in times of AI]()
 [//]:* [Why you should turn your research into a portfolio career](202608210915_portfolio_career.md)
+{% endcomment %}
 
 
 # <a id="research-env"></a> Building research environments for deep research
 
 Soon
 
+{% comment %}
 [//]: On the friendly and hostile work environments. Make sure you co-create a friendly environment
 [//]: 
 [//]: 
@@ -116,6 +123,7 @@ Soon
 [//]: * [On the friendly and hostile work environments. On (co-)creating friendly research spaces]()
 [//]: * [How restrictions can make your work easier]()
 [//]: * [Why you do what you do? On how to find your true motivation and shape your research path]()
+{% endcomment %}
 
 
 # <a id="research-agenda"></a> Developing research agendas
@@ -123,13 +131,16 @@ Soon
 Soon
 
 
+{% comment %}
 [//]: ## <a id="testimonials"></a> Testimonials
+{% endcomment %}
 
 
 # <a id="offer-all"></a> Work with me
 
 Soon
 
+{% comment %}
 [//]: link to ai-research-environment:
 [//]: * wyzwanie: 5 dni do uporzadkowania: 11-15 stycznia: 5 times 39 PLN
 [//]: 
@@ -154,6 +165,7 @@ Soon
 [//]: * other questions or comments:
 [//]:     * <a id="contact"></a> Link to email
 [//]:     * I reply to all emails myself within 3 working days.
+{% endcomment %}
 
 
 # Disclaimer

@@ -15,13 +15,18 @@ This site is currently hosting updates on my [academic research](research/resear
 
 * [essays](https://substack.com/@gosiaolejniczak) on the topics concerning knowledge work
 
+{% comment %}
 [//]: * [long-form writing projects I am involved in](books.md)
+{% endcomment %}
 
+{% comment %}
 [//]: * my work as a [scientific software developer](software/software.md);
+{% endcomment %}
 
 
 <br>
 
+{% comment %}
 [//]: # News
 [//]: 
 [//]: Sign up for my [newsletter](link), where I share weekly updates on my scientific and non-scientific projects. 
@@ -33,5 +38,6 @@ This site is currently hosting updates on my [academic research](research/resear
 [//]: # Disclaimer + how I work
 [//]: 
 [//]: * [how I use AI](ai.md)
+{% endcomment %}
 
 
