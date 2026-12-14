@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "A Topological Data Analysis Perspective on Non-Covalent Interactions in Relativistic Calculations"
-permalink: /research/published/tda_rho_ijqc2019/
+permalink: /research/published/olejniczak.etal_ijqc_2020/
 author_profile: false
 tags: tda
 ---
@@ -21,7 +21,7 @@ img {
 </head>
 <body>
 
-<img src="{{site.baseurl}}/assets/images/teaser2mod.png" alt="" style="width: 65%;" align="middle">
+<img src="{{site.base_path}}/images/research/teaser_olejniczak.etal_ijqc_2020.png" alt="" style="width: 65%;" align="middle">
 
 </body>
 </html>
