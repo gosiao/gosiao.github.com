@@ -1,0 +1,6 @@
+name: academic-website
+channels:
+  - conda-forge
+dependencies:
+  - quarto=1.9.38
+  - python=3.12
