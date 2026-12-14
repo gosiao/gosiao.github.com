@@ -7,6 +7,7 @@ author_profile: false
 
 Soon
 
+{% comment %}
 [//]: ## Writing
 [//]: 
 [//]: [Scientific publications](publications.md)
@@ -43,6 +44,7 @@ Soon
 [//]: * [Flowers & gardens]()
 [//]: * [Cats & dogs]()
 [//]: * [Bikes]()
+{% endcomment %}
 
 
 

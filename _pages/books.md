@@ -7,6 +7,7 @@ author_profile: false
 
 Soon
 
+{% comment %}
 [//]: ## My books
 [//]: 
 [//]: ### Published work
@@ -84,6 +85,7 @@ Soon
 [//]:   A living book reporting what we learn at Angoba (in polish)
 [//]: 
 [//]:   Tentative publishing date: December 2026.
+{% endcomment %}
 
 
 

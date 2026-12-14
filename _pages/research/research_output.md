@@ -19,10 +19,12 @@ author_profile: false
   *Quantum Chemistry Topology (QCT): principles and practices*, M. Olejniczak:
   a book, to be published
 
+{% comment %}
 [//]: #### Preprints
 [//]: 
 [//]: Topological robustness of a chemical bond and a molecular structure., M. Olejniczak
 [//]: AR0-AR12, M. Olejniczak
+{% endcomment %}
 
 
 ### Published work
@@ -158,6 +160,7 @@ author_profile: false
   [J. Chem. Phys.](http://aip.scitation.org/doi/10.1063/1.2938376)
 
 
+{% comment %}
 [//]: # PAPERS IN CONFERENCE PROCEEDINGS
 [//]: # 
 [//]: # PAPERS IN NON-REFEREED JOURNALS
@@ -171,12 +174,15 @@ author_profile: false
 [//]: # POSTERS
 [//]: # 
 [//]: # FEATURED WRITINGS AND WORKS
+{% endcomment %}
 
 
+{% comment %}
 [//]: ## Other publications
 [//]: 
 [//]: * Preprints of some of my research work: [link](link)
 [//]: 
 [//]: * Non-academic texts: [books](books.md) and [other texts](link)
+{% endcomment %}
 
 
