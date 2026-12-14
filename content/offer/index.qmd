@@ -5,20 +5,20 @@ description: "(AI) research engineering · Gosia Olejniczak"
 
 I help research teams and individuals enhance their workflows and ensure reproducibility by
 
-* [building customized research workflows and implementing working cycles](#research-env)
-* [developing research programs and agendas](#research-agenda)
-* [creating career portfolios](#storytelling)
+* building customized research workflows and implementing working cycles
+* developing research programs and agendas
+* creating career portfolios
 
 I combine my research experience in computational chemistry with DevOps-style methods from software development, productivity, motivation, and goal-setting techniques supported by research on learning, thinking, and creativity.
 I believe meaningful work starts with a good mindset, strategy and preparation.
 
-You can read more about my approach here, and explore recent [use cases](#usecases).
+[//]: You can read more about my approach here, and explore recent [use cases](#usecases).
 [//]: and [testimonials](#testimonials).
-If you want to transform your research environment with me as your guide, check [how we can work together](#offer-all).
+[//]: If you want to transform your research environment with me as your guide, check [how we can work together](#offer-all).
 
-## Case studies {#usecases}
+[//]: ## Case studies {#usecases}
 
-Soon
+[//]: Soon
 
 [//]: ## <a id="usecase-lit-data"></a> Extracting data from scientific literature
 [//]: 
@@ -26,9 +26,9 @@ Soon
 [//]: 
 [//]: ## <a id="usecase-compchem"></a> Orchestrating data-intensive computational chemistry research
 
-## Storytelling in science {#storytelling}
+[//]: ## Storytelling in science {#storytelling}
 
-Soon
+[//]: Soon
 
 [//]:Your research is telling a story. Make it an impactful one.
 [//]:
@@ -51,9 +51,9 @@ Soon
 [//]:* [Rediscovering craft in academic research in times of AI]()
 [//]:* [Why you should turn your research into a portfolio career](202608210915_portfolio_career.md)
 
-## Building research environments for deep research {#research-env}
+[//]: ## Building research environments for deep research {#research-env}
 
-Soon
+[//]: Soon
 
 [//]: On the friendly and hostile work environments. Make sure you co-create a friendly environment
 [//]: 
@@ -112,15 +112,15 @@ Soon
 [//]: * [How restrictions can make your work easier]()
 [//]: * [Why you do what you do? On how to find your true motivation and shape your research path]()
 
-## Developing research agendas {#research-agenda}
+[//]: ## Developing research agendas {#research-agenda}
 
-Soon
+[//]: Soon
 
 [//]: ## <a id="testimonials"></a> Testimonials
 
-## Work with me {#offer-all}
+[//]: ## Work with me {#offer-all}
 
-Soon
+[//]: Soon
 
 [//]: link to ai-research-environment:
 [//]: * wyzwanie: 5 dni do uporzadkowania: 11-15 stycznia: 5 times 39 PLN

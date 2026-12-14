@@ -55,7 +55,7 @@ publications: true
   Phys. Chem. Chem. Phys. 25, 5942 (2023),
   [arXiv](https://arxiv.org/abs/2212.08690),
   [Phys. Chem. Chem. Phys.](https://doi.org/10.1039/D2CP05893F),
-  [data on Zenodo](https://zenodo.org/record/7446735#.Y9PULNKE4XU)
+  [data on Zenodo](https://doi.org/10.5281/zenodo.7446735)
 
 * 2021
   *Relativistic frozen density embedding calculations of solvent effects on the nuclear magnetic resonance shielding constants of transition metal nuclei*,
@@ -63,14 +63,14 @@ publications: true
   Int. J. Quantum Chem. 121 (22), e26789 (2021),
   [arXiv](https://arxiv.org/abs/2106.00763),
   [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/10.1002/qua.26789),
-  [data on Zenodo](https://zenodo.org/record/4883729#.YRjKoHXnhH4)
+  [data on Zenodo](https://doi.org/10.5281/zenodo.4883729)
 
 * 2020
   *The DIRAC code for relativistic molecular calculations*,
   T. Saue *et al.*:
   J. Chem. Phys. 152, 204104 (2020),
   [arXiv](https://arxiv.org/abs/2002.06121),
-  [J. Chem. Phys.](https://aip.scitation.org/doi/full/10.1063/5.0004844)
+  [J. Chem. Phys.](https://doi.org/10.1063/5.0004844)
 
 * 2020
   *Investigating solvent effects on the magnetic properties of molybdate ions (MoO2-4) with relativistic embedding*,
@@ -86,7 +86,7 @@ publications: true
   [About](/research/published/olejniczak.etal_ijqc_2020/),
   [arXiv](https://arxiv.org/abs/1908.00911),
   [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/10.1002/qua.26133),
-  [data on Zenodo](https://zenodo.org/record/3358788#.XhIEz9-E45k);
+  [data on Zenodo](https://doi.org/10.5281/zenodo.3358788);
   [cover image](https://onlinelibrary.wiley.com/doi/abs/10.1002/qua.26199): Int. J. Quantum Chem. 120 (8), e26199
 
 * 2018 *NMR shielding constants in group 15 trifluorides*,
@@ -100,7 +100,7 @@ publications: true
   Phys. Chem. Chem. Phys. 19, 8400 (2017),
   [arXiV](https://arxiv.org/abs/1610.04280),
   [Phys. Chem. Chem. Phys.](https://pubs.rsc.org/en/content/articlelanding/2017/cp/c6cp08561j/unauth#!divAbstract),
-  [data on Zenodo:part1](https://zenodo.org/deposit/291373), [data on Zenodo:part2](https://zenodo.org/deposit/179667)
+  [data on Zenodo:part1](https://doi.org/10.5281/zenodo.291373), [data on Zenodo:part2](https://doi.org/10.5281/zenodo.179667)
 
 * 2014
   *Strong enhancement of parity violation effects in chiral uranium compounds*,
@@ -119,8 +119,8 @@ publications: true
   *A simple scheme for magnetic balance in four-component relativistic Kohn–Sham calculations of nuclear magnetic resonance shielding constants in a Gaussian basis*,
   M. Olejniczak, R. Bast, T. Saue, M. Pecul:
   J. Chem. Phys. 136, 014108 (2012),
-  [J. Chem. Phys.](https://aip.scitation.org/doi/citedby/10.1063/1.3671390),
-  [correction](https://aip.scitation.org/doi/full/10.1063/1.4725184)
+  [J. Chem. Phys.](https://doi.org/10.1063/1.3671390),
+  [correction](https://doi.org/10.1063/1.4725184)
 
 * 2011
   *NMR Shielding Constants in PH3, Absolute Shielding Scale, and the Nuclear Magnetic Moment of 31P*,
@@ -150,7 +150,7 @@ publications: true
   *Theoretical investigation on the linear and nonlinear susceptibilities of urea crystal*,
   M. Olejniczak, M. Pecul, B. Champagne, E. Botek:
   J. Chem. Phys. 128, 244713 (2008),
-  [J. Chem. Phys.](http://aip.scitation.org/doi/10.1063/1.2938376)
+  [J. Chem. Phys.](https://doi.org/10.1063/1.2938376)
 
 [//]: # PAPERS IN CONFERENCE PROCEEDINGS
 [//]: # 

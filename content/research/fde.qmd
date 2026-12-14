@@ -35,7 +35,7 @@ The key contributions of this project include the adaptations and testing of FDE
   Int. J. Quantum Chem. 121 (22), e26789 (2021),
   [arXiv](https://arxiv.org/abs/2106.00763),
   [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/10.1002/qua.26789),
-  [data on Zenodo](https://zenodo.org/record/4883729#.YRjKoHXnhH4)
+  [data on Zenodo](https://doi.org/10.5281/zenodo.4883729)
 
 * 2020
   *Investigating solvent effects on the magnetic properties of molybdate ions (MoO2-4) with relativistic embedding*,
@@ -44,4 +44,4 @@ The key contributions of this project include the adaptations and testing of FDE
   [arXiv](https://arxiv.org/abs/1912.06192),
   [Int. J. Quantum Chem.](https://onlinelibrary.wiley.com/doi/abs/10.1002/qua.26207)
 
-*Project funded by the [National Science Center](https://ncn.gov.pl/?language=en), grant number 2016/23/D/ST4/03217 and 2020/38/E/ST4/00614*
+*Project funded by the [National Science Center](https://www.ncn.gov.pl/en), grant number 2016/23/D/ST4/03217 and 2020/38/E/ST4/00614*

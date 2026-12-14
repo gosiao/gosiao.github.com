@@ -3,7 +3,9 @@ title: "Books"
 description: "Books · Gosia Olejniczak"
 ---
 
-Soon
+[Books in preparation](/research/research_output.html#books) · [Published book chapters](/research/research_output.html#book-chapters)
+
+[//]: Soon
 
 [//]: ## My books
 [//]: 
