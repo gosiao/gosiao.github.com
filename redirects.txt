@@ -1,0 +1,10 @@
+# Old output file and destination
+about.html /
+about/index.html /
+publications/index.html /research/research_output.html
+research/published/tda_rho_ijqc2019/index.html /research/published/olejniczak.etal_ijqc_2020/
+blog/index.html https://gosiao.substack.com/
+tags/index.html https://gosiao.substack.com/
+altair-barplots/index.html https://gosiao.substack.com/
+altair-interactive1/index.html https://gosiao.substack.com/
+technical-reading/index.html https://gosiao.substack.com/
