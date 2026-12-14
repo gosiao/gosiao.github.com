@@ -1,22 +1,47 @@
-# gosiao.github.io
+---
+created: 2026-12-14
+LLM: "OpenAI GPT-6 (Codex)"
+---
 
-This page is licensed under a [Creative Commons Attribution 4.0 International license](https://creativecommons.org/licenses/by/4.0/), maintained in [Quarto](https://quarto.org/), inspired by [AcademicPages](https://github.com/academicpages/academicpages.github.io) (a fork of [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/)), and hosted on [GitHub](https://github.com/gosiao/gosiao.github.com) thanks to [GitHub Pages](https://pages.github.com/).
+# Gosia Olejniczak’s academic website
 
+[gosiao.github.io](https://gosiao.github.io/) presents research, publications, projects and resources. Essays live on [Substack](https://gosiao.substack.com/).
 
-## Local redesign preview
+**Updating the site?** Start with the [maintenance guide](AI_maintenance_guide.md). A push to `master` starts a public deployment.
 
-From the repository root, create a local environment once and run the preview.
+## Structure
 
-```sh
-CONDA_PKGS_DIRS="$PWD/.conda-pkgs" conda create --override-channels -c conda-forge -p "$PWD/.conda-env" --file environment.yml
+| Location | Purpose |
+| --- | --- |
+| `content/` | Editable Quarto Markdown pages, starting with `index.qmd` |
+| `design/` | Shared HTML template, navigation and Quarto configuration |
+| `assets/` | CSS and WebP images |
+| `build.py`, `redirects.txt` | Filter author notes, render pages, add assets, sitemap and redirects |
+| `environment.yml`, `.github/pages-linux-64.txt` | Environment specification and exact Linux build packages |
+| `.github/workflows/pages.yml` | GitHub Pages build and deployment |
+| `_archive/` | Historical posts and supporting material excluded from the site |
+| `_site/` | Disposable local output, ignored by Git |
+
+## Build and preview
+
+From the repository root on Linux x86-64 with Conda, create the environment once.
+
+```bash
+CONDA_PKGS_DIRS="$PWD/.conda-pkgs" conda create --yes --prefix "$PWD/.conda-env" \
+  --override-channels -c conda-forge --file .github/pages-linux-64.txt
+```
+
+Build with Python 3.12 and Quarto 1.11.9, then open [the local preview](http://127.0.0.1:48127/).
+
+```bash
 conda run -p "$PWD/.conda-env" python build.py
 conda run -p "$PWD/.conda-env" python -m http.server 48127 --bind 127.0.0.1 --directory _site
 ```
 
-Open http://127.0.0.1:48127/ and rebuild after editing pages in `content/`.
-Always use `build.py` so lines starting with `[//]:` are omitted before rendering.
-These notes remain visible in Git. Never put secrets in them.
-The build replaces the generated `_site/` directory.
-The shared template and configuration live in `design/`, styles in `assets/`,
-and old post sources in `_archive/`. Only generated files belong in deployment.
-The production branch still uses Jekyll while this redesign is under review.
+Use `build.py` for every render. It omits lines beginning with `[//]:` before Quarto processes them. **Notes are still public in this repository.** Keep confidential information outside Git.
+
+## Deployment
+
+[GitHub Actions](https://github.com/gosiao/gosiao.github.com/actions/workflows/pages.yml) builds pushes to `master` and publishes only the checked contents of `_site/` via the `github-pages` environment. The website uses static HTML, CSS and local images. No backend is required.
+
+The site content retains its [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) notice. See also [LICENSE.txt](LICENSE.txt). The earlier Jekyll site drew inspiration from [AcademicPages](https://github.com/academicpages/academicpages.github.io) and [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/).
