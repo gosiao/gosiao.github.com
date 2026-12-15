@@ -12,28 +12,52 @@
 <header>
   <a class="name" href="/">Gosia Olejniczak</a>
   <nav aria-label="Main">
-    <a href="/research/">Research</a>
-    <a href="/research/research_output.html">Publications</a>
-    <a href="/projects/">Projects</a>
-    <a href="/links/">Resources</a>
-    <a href="https://gosiao.substack.com/">Substack ↗</a>
+    <a$if(home)$ aria-current="page"$endif$ href="/">About</a>
+    <a$if(research)$ aria-current="page"$endif$ href="/research/">Research</a>
+    <a$if(projects)$ aria-current="page"$endif$ href="/projects/">Projects</a>
+    <a href="$newsletter_url$">Newsletter</a>
   </nav>
 </header>
 <main id="content"$if(home)$ class="home"$endif$>
 $if(home)$
   <aside>
-    <img src="/assets/images/profile.webp" width="190" height="190" alt="Gosia Olejniczak">
-    <a href="https://orcid.org/0000-0002-8370-9570">ORCID profile ↗</a>
+    <img src="/assets/images/profile.webp" width="351" height="466" alt="Portrait of Gosia Olejniczak">
+    <p class="affiliation">Academic researcher</p>
+    <nav class="profile-links" aria-label="Professional profiles and contact">
+      <a href="$profile-linkedin$" aria-label="LinkedIn profile" title="LinkedIn">
+        <svg aria-hidden="true"><use href="/assets/icons/profiles.svg#linkedin"></use></svg>
+      </a>
+      <a href="$profile-orcid$" aria-label="ORCID profile" title="ORCID">
+        <svg aria-hidden="true"><use href="/assets/icons/profiles.svg#orcid"></use></svg>
+      </a>
+      <a href="$profile-google-scholar$" aria-label="Google Scholar profile" title="Google Scholar">
+        <svg aria-hidden="true"><use href="/assets/icons/profiles.svg#scholar"></use></svg>
+      </a>
+      <a href="$profile-arxiv$" aria-label="arXiv author profile" title="arXiv">
+        <svg aria-hidden="true"><use href="/assets/icons/profiles.svg#arxiv"></use></svg>
+      </a>
+      <a href="$profile-github$" aria-label="GitHub profile" title="GitHub">
+        <svg aria-hidden="true"><use href="/assets/icons/profiles.svg#github"></use></svg>
+      </a>
+      <a href="$profile-gitlab$" aria-label="GitLab profile" title="GitLab">
+        <svg aria-hidden="true"><use href="/assets/icons/profiles.svg#gitlab"></use></svg>
+      </a>
+      $if(contact-email)$
+      <a href="mailto:$contact-email$?subject=$contact-subject$" aria-label="Email Malgorzata Olejniczak" title="Email">
+        <svg aria-hidden="true"><use href="/assets/icons/profiles.svg#email"></use></svg>
+      </a>
+      $endif$
+    </nav>
   </aside>
 $endif$
   <article$if(publications)$ class="publications"$endif$>
-    <h1>$title$</h1>
+    $if(home)$<h1 class="visually-hidden">$title$</h1>$else$<h1>$title$</h1>$endif$
     $body$
   </article>
 </main>
 <footer>
   <span>Gosia Olejniczak</span>
-  <a href="https://gosiao.substack.com/">Essays on knowledge work ↗</a>
+  <a href="$newsletter_url$">Essays on knowledge work ↗</a>
 </footer>
 </body>
 </html>

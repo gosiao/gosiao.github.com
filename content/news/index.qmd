@@ -19,7 +19,7 @@ description: "News · Gosia Olejniczak"
 
 *Recent update: Aug 2026*
 
-* *Academic positions:* Currently, there are no open positions, but if you are interested in working at the intersection of quantum chemistry and data science and looking for an internship, a Ph.D./M.Sc./B.Sc. thesis project, or a postdoc position, contact me at "malgorzata.olejniczak [at] cent.uw.edu.pl".
+* *Academic positions:* There are currently no open positions. Please get in touch if you are interested in an internship, a thesis project or a postdoctoral position.
 
 * *Other positions:*
   * I will be looking for candidates interested in working at the forefront of the AI-based research advancing computational chemistry analysis. If you are interested, see [Futuchem](/research/futuchem.html).

@@ -1,6 +1,7 @@
 ---
 title: "FUTUCHEM"
 description: "FUTUCHEM · Gosia Olejniczak"
+research: true
 ---
 
 [Pilot research projects](/research/#pilot-research-projects) · [News](/news/)

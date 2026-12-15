@@ -13,3 +13,4 @@ format:
 execute:
   enabled: false
 lang: en
+newsletter_url: "{{< var newsletter.url >}}"
