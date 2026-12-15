@@ -1,6 +1,7 @@
 ---
 title: "A Topological Data Analysis Perspective on Non-Covalent Interactions in Relativistic Calculations"
 shorttitle: "Topology of non-covalent interactions"
+research: true
 description: "A Topological Data Analysis Perspective on Non-Covalent Interactions in Relativistic Calculations · Gosia Olejniczak"
 ---
 

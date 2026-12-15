@@ -1,6 +1,7 @@
 ---
 title: "Molecules in realistic environments"
 description: "Molecules in realistic environments · Gosia Olejniczak"
+research: true
 ---
 
 This project focuses on modeling molecules in realistic environments subjected to various perturbations.

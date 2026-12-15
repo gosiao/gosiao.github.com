@@ -163,7 +163,15 @@ conda run -p "$PWD/.conda-env" python build.py
 conda run -p "$PWD/.conda-env" python -m http.server 48127 --bind 127.0.0.1 --directory _site
 ```
 
-Open [http://127.0.0.1:48127/](http://127.0.0.1:48127/). Leave the server running. In another terminal at the same repository root, run the build again after each edit and refresh the browser.
+After the server starts, open [http://127.0.0.1:48127/](http://127.0.0.1:48127/) in your browser. Leave the server running. In another terminal at the same repository root, run the build again after each edit and refresh the browser. The existing server will then serve the updated `_site/` files.
+
+If you see `OSError: [Errno 98] Address already in use`, a process already has port 48127 open. First try the preview link. If it is not this website, start a second server on port 48128 and open its matching link.
+
+```bash
+conda run -p "$PWD/.conda-env" python -m http.server 48128 --bind 127.0.0.1 --directory _site
+```
+
+Open [http://127.0.0.1:48128/](http://127.0.0.1:48128/). When finished, press Ctrl+C in the terminal running each server.
 
 ```bash
 conda run -p "$PWD/.conda-env" python build.py
@@ -272,7 +280,7 @@ Reference it in a page with a caption and meaningful alternative text.
 ![Figure caption](/assets/images/diagram.webp){fig-alt="Describe the information conveyed by the figure"}
 ```
 
-Replace `assets/images/profile.webp` with a reviewed portrait using the same name to retain the current layout. Check the circular crop on a narrow screen. Every top-level WebP in this directory is published, even if unlinked.
+Replace `assets/images/profile.webp` with a reviewed portrait using the same name to retain the current layout. The portrait keeps its natural proportions. Every top-level WebP in this directory is published, even if unlinked.
 
 For downloadable papers, data or slides, use a stable, public DOI or an institutional repository link. For example, an existing dataset link is `[Research data on Zenodo](https://doi.org/10.5281/zenodo.3358788)`. For a direct download, upload the approved file to a public research repository, copy its public download URL and add a link on the corresponding page. Replace the sample URL, file type and size in this example.
 
@@ -285,7 +293,11 @@ Test the link while signed out. The current build and workflow accept no local P
 ## Navigation and appearance
 
 - In `design/page.html`, edit the anchors inside `<nav aria-label="Main">`. For the example page, insert `<a href="/teaching/">Teaching</a>`. Test keyboard focus and mobile wrapping.
-- For a new Substack address, check the header, footer, homepage, `redirects.txt` and the external destination check in `build.py`. Use `git grep -n -i substack -- content design redirects.txt build.py` to locate references. The blog and old article URLs currently point to the publication homepage.
+- Edit `design/_variables.yml` to update personal links. The `profiles` keys hold the professional profile URLs; `newsletter.url` holds the Substack address; and `contact.email_alias` holds the dedicated public email alias. It is currently blank, so the email icon is omitted until you confirm a dedicated alias. Never put your primary email, credentials or other confidential information in this file.
+- The contact subject is stored as the URI-encoded `contact.subject_prefix` value. It opens as `[Personal Website]` in the email subject. Keep the encoding when editing it.
+- Quarto substitutes these values in Markdown and document metadata with `{{< var ... >}}`. The custom HTML template cannot evaluate those shortcodes directly, so `content/index.qmd` passes profile and contact variables through its front matter; `design/_quarto.yml` passes the newsletter URL to the shared template. Keep those references in place rather than copying the URLs into pages.
+- Before enabling email contact, put only the confirmed dedicated alias in `contact.email_alias`, rebuild locally, and verify the resulting `mailto:` subject. Check generated `_site/` pages and public documents for the primary address before requesting publication. The shared profile component can later be moved to a `contact.qmd` page while retaining the same configuration variables.
+- Quarto variables are not evaluated in `redirects.txt` or by the external-destination check in `build.py`. If the newsletter address changes, also update its legacy redirects in `redirects.txt` and the accepted destination in `build.py`. Those are the only separate operational references.
 - In `assets/styles.css`, edit `--ink`, `--muted`, `--link` and `--rule` under `:root`. Change `--serif` for headings and the `body` font declaration for body text. The small section labels also use system fonts. Adjust `--width` and `--space` for layout. Keep visible keyboard focus and readable color contrast. Check both sides of the 650px and 850px breakpoints.
 - Leave `build.py`, `design/_quarto.yml`, `.github/`, `environment.yml`, `_archive/` and `LICENSE.txt` alone during routine edits. Do not edit `.git/`, generated `_site/`, or the Conda environment. A toolchain update should change the environment specification and Linux lock together after a clean test.
 
@@ -365,7 +377,7 @@ After a successful preview, use `git push origin master`. If Git reports a confl
 | Conda asks for default-channel terms | Use the explicit conda-forge command in step 4. Check that you selected the correct package file for your platform. |
 | Build fails | Read the first error. Check YAML quoting, both `---` boundaries, Markdown links and duplicate redirect destinations. An older preview can remain visible after a failed build. |
 | Existing output is unmanaged | Inspect `_site/`. If it contains wanted files, preserve the directory under a new unused name outside the repository before rebuilding. |
-| Port is busy | Use `48128` instead of `48127` in the server command and browser URL. |
+| Port is busy | Open the existing preview, or use `48128` in both the server command and browser URL. Stop your preview with Ctrl+C when finished. |
 | Image or page is missing | Rebuild, check exact letter case and `.html` versus directory routes, then inspect `git status --short` for untracked files. |
 | Notes appear in a preview | Use `python build.py` through Conda. Prefix every hidden line with `[//]:`. Rebuild and refresh. |
 | Git rejects a push | Run `git fetch origin` and `git log --oneline --left-right master...origin/master`. For diverged histories, preserve your commits and review a normal merge. Do not force-push. |
