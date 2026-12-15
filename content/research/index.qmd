@@ -13,7 +13,7 @@ Browse my [publications](/research/research_output.html) and [research ideas](/r
 
 * [Futuchem](/research/futuchem.html)
 
-## On-going research projects:
+## Funded research projects:
 
 * [Topological Data Analysis of quantum chemistry data](/research/tda_and_qchem.html)
 * [Molecules in realistic environments - the Frozen Density Embedding approach](/research/fde.html)
