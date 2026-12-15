@@ -1,5 +1,5 @@
 ---
-title: "Publications"
+title: "Research output"
 description: "Books in preparation, published chapters and refereed journal articles by Gosia Olejniczak."
 publications: true
 research: true
