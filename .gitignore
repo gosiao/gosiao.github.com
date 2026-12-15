@@ -2,6 +2,7 @@ _site/
 .quarto/
 .conda-env/
 .conda-pkgs/
+.local-quarto/
 __pycache__/
 .DS_Store
 .env

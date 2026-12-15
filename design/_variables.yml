@@ -1,0 +1,15 @@
+profiles:
+  linkedin: "https://www.linkedin.com/in/malgorzata-olejniczak"
+  orcid: "https://orcid.org/0000-0002-8370-9570"
+  google_scholar: "https://scholar.google.com/citations?user=dkW7eo0AAAAJ&hl=pl"
+  arxiv: "https://arxiv.org/a/olejniczak_m_1.html"
+  github: "https://github.com/gosiao"
+  gitlab: "https://gitlab.com/gosia"
+
+newsletter:
+  url: "https://gosiao.substack.com/"
+
+contact:
+  email_alias: "gosia.olejniczak+contact@gmail.com"
+  # Percent-encoded for a mailto URI; it appears as [Personal Website] in the email subject.
+  subject_prefix: "%5BPersonal%20Website%5D"

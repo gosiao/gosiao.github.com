@@ -5,7 +5,7 @@ LLM: "OpenAI GPT-6 (Codex)"
 
 # Gosia Olejniczak’s academic website
 
-[gosiao.github.io](https://gosiao.github.io/) presents research, publications, projects and resources. Essays live on [Substack](https://gosiao.substack.com/).
+[gosiao.github.io](https://gosiao.github.io/) presents research, publications, projects and resources. Essays live on the newsletter linked in the site navigation.
 
 **Updating the site?** Start with the [maintenance guide](AI_maintenance_guide.md). A push to `master` starts a public deployment.
 
@@ -14,7 +14,7 @@ LLM: "OpenAI GPT-6 (Codex)"
 | Location | Purpose |
 | --- | --- |
 | `content/` | Editable Quarto Markdown pages, starting with `index.qmd` |
-| `design/` | Shared HTML template, navigation and Quarto configuration |
+| `design/` | Shared HTML template, navigation, Quarto settings and `_variables.yml` personal links |
 | `assets/` | CSS and WebP images |
 | `build.py`, `redirects.txt` | Filter author notes, render pages, add assets, sitemap and redirects |
 | `environment.yml`, `.github/pages-linux-64.txt` | Environment specification and exact Linux build packages |

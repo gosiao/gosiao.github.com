@@ -1,6 +1,7 @@
 ---
 title: "Research idea platform"
 description: "Research idea platform · Gosia Olejniczak"
+research: true
 ---
 
 [Research projects](/projects/) · [Published work](/research/research_output.html#published-work)

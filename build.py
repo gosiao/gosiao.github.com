@@ -28,6 +28,7 @@ def build():
         assets = output / "assets"
         assets.mkdir(exist_ok=True)
         shutil.copy2(ROOT / "assets/styles.css", assets)
+        shutil.copytree(ROOT / "assets/icons", assets / "icons", dirs_exist_ok=True)
         for image in (ROOT / "assets/images").glob("*.webp"):
             (assets / "images").mkdir(exist_ok=True)
             shutil.copy2(image, assets / "images")
