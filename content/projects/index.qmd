@@ -4,7 +4,19 @@ description: "Projects · Gosia Olejniczak"
 projects: true
 ---
 
-[Academic research projects](/research/)
+## Scientific research
+
+* [Academic research projects](/research/)
+
+## Local and hybrid events
+
+[//]: * Technical Book Club (announced for November 2026): [sign up not to miss it!](TODO)
+
+### Past events
+
+* [Comp-sci-tools workshops (CeNT, University of Warsaw, 2020)](https://comp-sci-tools.github.io/)
+
+
 
 [//]: ## Other projects
 
