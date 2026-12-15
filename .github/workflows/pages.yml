@@ -37,7 +37,7 @@ jobs:
           test -s _site/index.html
           test -s _site/assets/styles.css
           test -s _site/sitemap.xml
-          unexpected=$(find _site \( -type l -o -type f ! \( -name '*.html' -o -name '*.css' -o -name '*.webp' -o -name sitemap.xml -o -name robots.txt -o -name .nojekyll \) \) -print -quit)
+          unexpected=$(find _site \( -type l -o -type f ! \( -name '*.html' -o -name '*.css' -o -name '*.webp' -o -name '*.svg' -o -name sitemap.xml -o -name robots.txt -o -name .nojekyll \) \) -print -quit)
           test -z "$unexpected"
           if grep -riEq '\[//\]:|<script[[:space:]>]|file://|/home/|/Users/' --include='*.html' _site; then
             echo 'Unexpected notes, scripts or local paths in rendered HTML.' >&2
