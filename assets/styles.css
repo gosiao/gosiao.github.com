@@ -9,8 +9,8 @@
 }
 * { box-sizing: border-box }
 body { margin: 0; color: var(--ink); font: 1.04rem/1.65 system-ui, sans-serif }
-header, main, footer { width: var(--width); margin: auto }
-header, nav, footer {
+header, main { width: var(--width); margin: auto }
+header, nav {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -19,7 +19,7 @@ header, nav, footer {
 }
 header { padding: 27px 0; border-bottom: 1px solid var(--rule) }
 .name { font: bold 1.22rem var(--serif) }
-nav, footer, aside a { font-size: .94rem }
+nav, aside a { font-size: .94rem }
 a { color: var(--link); text-underline-offset: .23em; text-decoration-thickness: 1px }
 nav a, .name, .topic { color: var(--ink); text-decoration: none }
 a:hover { color: #004957; text-decoration: underline }
@@ -73,7 +73,6 @@ p:has(> .topic) { margin: 0; max-width: none }
 .publications em:first-of-type { font: normal 1.28rem/1.35 var(--serif) }
 figure { margin: 2em auto }
 figcaption { font-size: .94rem; color: var(--muted) }
-footer { border-top: 1px solid var(--rule); padding: 25px 0 40px; color: var(--muted) }
 @media (max-width: 850px) {
   header { display: grid }
   nav { justify-content: flex-start; column-gap: 20px }

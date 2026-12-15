@@ -193,7 +193,7 @@ Stop the server with Ctrl+C. The build replaces `_site/`. Keep all original mate
 | Research engineering, AI use or books | `content/offer/index.qmd`, `content/ai.qmd`, `content/portfolio/books/index.qmd` |
 | Research ideas or Futuchem | `content/research/ideas.qmd`, `content/research/futuchem.qmd` |
 | Portrait, diagrams and styles | `assets/images/` and `assets/styles.css` |
-| Navigation, ORCID and footer | `design/page.html` |
+| Navigation and profile links | `design/page.html` |
 
 Open the file with your editor, for example `nano content/index.qmd`. In nano, save with Ctrl+O, Enter and exit with Ctrl+X. Keep the two `---` delimiters and existing options such as `home: true` or `publications: true`. The template turns the title into the page heading. Use `##` for sections and `###` for subsections. A normal link looks like `[Research](/research/)`.
 
