@@ -163,7 +163,15 @@ conda run -p "$PWD/.conda-env" python build.py
 conda run -p "$PWD/.conda-env" python -m http.server 48127 --bind 127.0.0.1 --directory _site
 ```
 
-Open [http://127.0.0.1:48127/](http://127.0.0.1:48127/). Leave the server running. In another terminal at the same repository root, run the build again after each edit and refresh the browser.
+After the server starts, open [http://127.0.0.1:48127/](http://127.0.0.1:48127/) in your browser. Leave the server running. In another terminal at the same repository root, run the build again after each edit and refresh the browser. The existing server will then serve the updated `_site/` files.
+
+If you see `OSError: [Errno 98] Address already in use`, a process already has port 48127 open. First try the preview link. If it is not this website, start a second server on port 48128 and open its matching link.
+
+```bash
+conda run -p "$PWD/.conda-env" python -m http.server 48128 --bind 127.0.0.1 --directory _site
+```
+
+Open [http://127.0.0.1:48128/](http://127.0.0.1:48128/). When finished, press Ctrl+C in the terminal running each server.
 
 ```bash
 conda run -p "$PWD/.conda-env" python build.py
@@ -365,7 +373,7 @@ After a successful preview, use `git push origin master`. If Git reports a confl
 | Conda asks for default-channel terms | Use the explicit conda-forge command in step 4. Check that you selected the correct package file for your platform. |
 | Build fails | Read the first error. Check YAML quoting, both `---` boundaries, Markdown links and duplicate redirect destinations. An older preview can remain visible after a failed build. |
 | Existing output is unmanaged | Inspect `_site/`. If it contains wanted files, preserve the directory under a new unused name outside the repository before rebuilding. |
-| Port is busy | Use `48128` instead of `48127` in the server command and browser URL. |
+| Port is busy | Open the existing preview, or use `48128` in both the server command and browser URL. Stop your preview with Ctrl+C when finished. |
 | Image or page is missing | Rebuild, check exact letter case and `.html` versus directory routes, then inspect `git status --short` for untracked files. |
 | Notes appear in a preview | Use `python build.py` through Conda. Prefix every hidden line with `[//]:`. Rebuild and refresh. |
 | Git rejects a push | Run `git fetch origin` and `git log --oneline --left-right master...origin/master`. For diverged histories, preserve your commits and review a normal merge. Do not force-push. |

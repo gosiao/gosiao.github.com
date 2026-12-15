@@ -38,6 +38,10 @@ conda run -p "$PWD/.conda-env" python build.py
 conda run -p "$PWD/.conda-env" python -m http.server 48127 --bind 127.0.0.1 --directory _site
 ```
 
+If the server reports `Address already in use`, a preview is already using that port. Open the link above. If it does not show this site, choose another port, such as `48128`, in both the command and browser address. Keep the server running while you preview. Press Ctrl+C in its terminal when you are finished.
+
+After the server starts, open [http://127.0.0.1:48127/](http://127.0.0.1:48127/) in your browser.
+
 Use `build.py` for every render. It omits lines beginning with `[//]:` before Quarto processes them. **Notes are still public in this repository.** Keep confidential information outside Git.
 
 ## Deployment
