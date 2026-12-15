@@ -1,13 +1,10 @@
 ---
 title: "Projects"
 description: "Projects · Gosia Olejniczak"
+projects: true
 ---
 
-[Molecules in realistic environments](/research/fde.html){.topic}
-
-[Topology and quantum chemistry](/research/tda_and_qchem.html){.topic}
-
-[Futuchem](/research/futuchem.html){.topic}
+[Academic research projects](/research/)
 
 [//]: ## Other projects
 

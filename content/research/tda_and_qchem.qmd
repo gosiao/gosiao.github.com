@@ -1,6 +1,7 @@
 ---
 title: "Topology and quantum chemistry"
 description: "Topology and quantum chemistry · Gosia Olejniczak"
+research: true
 ---
 
 [//]: # TODO: write the introduction

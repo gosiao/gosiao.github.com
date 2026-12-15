@@ -1,39 +1,16 @@
 ---
-title: "Quantum chemistry and data science"
-description: "Gosia Olejniczak’s research in computational quantum chemistry and data science, publications, projects and essays."
+title: "About"
+shorttitle: "About"
+description: "Gosia Olejniczak’s academic research and broader intellectual interests."
 home: true
+profile-linkedin: "{{< var profiles.linkedin >}}"
+profile-orcid: "{{< var profiles.orcid >}}"
+profile-google-scholar: "{{< var profiles.google_scholar >}}"
+profile-arxiv: "{{< var profiles.arxiv >}}"
+profile-github: "{{< var profiles.github >}}"
+profile-gitlab: "{{< var profiles.gitlab >}}"
+contact-email: "{{< var contact.email_alias >}}"
+contact-subject: "{{< var contact.subject_prefix >}}"
 ---
 
-I’m Gosia Olejniczak. I study how molecules behave in complex environments and work on improving computational quantum chemistry workflows.
-
-[View publications](/research/research_output.html)
-
-## Research topics
-
-[Molecules in realistic environments](/research/fde.html){.topic}
-
-[Topology and quantum chemistry](/research/tda_and_qchem.html){.topic}
-
-## About
-
-This site is currently hosting updates on my [academic research](/research/) and links to other scientific and non-scientific projects, events, and initiatives that I am currently involved in, including:
-
-* my work as an [AI research engineer](/offer/)
-
-* [essays](https://substack.com/@gosiaolejniczak) on the topics concerning knowledge work
-
-[//]: * [long-form writing projects I am involved in](books.md)
-
-[//]: * my work as a [scientific software developer](software/software.md);
-
-[//]: # News
-[//]: 
-[//]: Sign up for my [newsletter](link), where I share weekly updates on my scientific and non-scientific projects. 
-[//]: I also welcome comments and emails, and I am open to event invitations.
-[//]: Please check the contact information page: [link](link). 
-[//]: If you are interested in working with me, check my [offer](offer.md).
-[//]: Thank you for thinking of me!
-[//]: 
-[//]: # Disclaimer + how I work
-[//]: 
-[//]: * [how I use AI](ai.md)
+I’m Gosia Olejniczak. My academic work has focused on computational quantum chemistry and data science: understanding how molecules behave in complex environments and improving the methods and workflows used to study them. Alongside research, I’m interested in the wider practice of knowledge work, including how digital tools shape the way we think, collaborate and share ideas. My interests may change over time, and this site is intended to make room for that: it brings together an introduction to my work, current research, and projects that sit beyond a single discipline. I also write about knowledge work in my [Substack newsletter]({{< var newsletter.url >}}). This is a place to find a clear overview of what I’m working on and to follow the questions and activities that matter to me.

@@ -2,6 +2,7 @@
 title: "Research at the intersection of computational chemistry, data science, and artificial intelligence."
 shorttitle: Research
 description: "Research at the intersection of computational chemistry, data science, and artificial intelligence. · Gosia Olejniczak"
+research: true
 ---
 
 I am looking for ways to improve computational quantum chemistry workflows and develop methods that contribute to a deeper understanding of the behavior of molecular systems in complex environments.
