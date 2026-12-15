@@ -5,7 +5,7 @@ LLM: "OpenAI GPT-6 (Codex)"
 
 # Gosia Olejniczak’s academic website
 
-[gosiao.github.io](https://gosiao.github.io/) presents research, publications, projects and resources. Essays live on the newsletter linked in the site navigation.
+This repository contains data about my projects and initiatives, and is rendered to a static website at [https://gosiao.github.io](https://gosiao.github.io/) via GitHub Pages. The content is written by me; the pages are generated with AI assistance.
 
 **Updating the site?** Start with the [maintenance guide](AI_maintenance_guide.md). A push to `master` starts a public deployment.
 
@@ -48,4 +48,6 @@ Use `build.py` for every render. It omits lines beginning with `[//]:` before Qu
 
 [GitHub Actions](https://github.com/gosiao/gosiao.github.com/actions/workflows/pages.yml) builds pushes to `master` and publishes only the checked contents of `_site/` via the `github-pages` environment. The website uses static HTML, CSS and local images. No backend is required.
 
-The site content retains its [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) notice. See also [LICENSE.txt](LICENSE.txt). The earlier Jekyll site drew inspiration from [AcademicPages](https://github.com/academicpages/academicpages.github.io) and [Minimal Mistakes](https://mademistakes.com/work/minimal-mistakes-jekyll-theme/).
+## License
+
+The website content is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). See [LICENSE.txt](LICENSE.txt) for the full license text. Third-party materials remain subject to their own license and attribution terms.
