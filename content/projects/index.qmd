@@ -4,11 +4,21 @@ description: "Projects · Gosia Olejniczak"
 projects: true
 ---
 
-## Scientific research
+## Writing
 
-* [Academic research projects](/research/)
+* [Scientific publications](/research/research_output.html)
 
-## Local and hybrid events
+[//]: [Books](books.md)
+
+* [Short essays on scientific and technical topics]({{< var newsletter.url >}})
+
+[//]: ## Coding
+
+[//]: [Software](software.md)
+
+## Teaching and related initiatives
+
+* [AI research engineering: consulting, workshops and products](/offer/)
 
 [//]: * Technical Book Club (announced for November 2026): [sign up not to miss it!](TODO)
 
@@ -16,41 +26,11 @@ projects: true
 
 * [Comp-sci-tools workshops (CeNT, University of Warsaw, 2020)](https://comp-sci-tools.github.io/)
 
-
-
-[//]: ## Other projects
-
-[//]: Soon
-
-[//]: ## Writing
-[//]: 
-[//]: [Scientific publications](publications.md)
-[//]: 
-[//]: [Books](books.md)
-[//]: 
-[//]: [Short essays](short.md - redirect to blog - various: scientist of the future; data stories; connecting the dots, etc. as hashtags)
-[//]: 
-[//]: 
-[//]: ## Coding
-[//]: 
-[//]: [Software](software.md)
-[//]: 
-[//]: 
-[//]: ## Teaching and related initiatives
-[//]: 
-[//]: ### Local and hybrid events
-[//]: 
-[//]: * Technical Book Club (announced for November 2026): [sign up not to miss it!](TODO)
-[//]: 
-[//]: #### Past events:
-[//]: 
-[//]: * [Comp-sci-tools workshops (2020)](https://comp-sci-tools.github.io/)
-[//]: 
-[//]: ## Learning
-[//]: 
 [//]: ## Reading
-[//]: 
+
 [//]: * [My reading list](Notion-TODO)
+
+[//]: ## Learning
 [//]: 
 [//]: ## Other projects
 [//]: 
