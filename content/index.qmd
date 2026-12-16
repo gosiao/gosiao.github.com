@@ -17,7 +17,7 @@ Welcome!
 
 This website brings together updates on my [academic research](/research/) in computational quantum chemistry and on other scientific and non-scientific [projects, events, and initiatives](/projects/) that I am currently involved in, including:
 
-* AI research engineering, with a particular focus on developing AI-assisted tools and workflows for researchers.
+* AI research engineering: developing AI-assisted tools and workflows for researchers. This work supports my aim to [help scientists and thinkers work at their best.](/offer/)
 
 * [Essays]({{< var newsletter.url >}}) on scientific and technical topics, where I share ideas and document what I learn along the way.
 

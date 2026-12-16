@@ -1,11 +1,11 @@
 ---
-title: "(AI) research engineering"
-description: "(AI) research engineering · Gosia Olejniczak"
+title: "AI research engineering"
+description: "AI research engineering · Gosia Olejniczak"
 ---
 
 I help research teams and individuals enhance their workflows and ensure reproducibility by
 
-* building customized research workflows and implementing working cycles
+* building customized research workflows
 * developing research programs and agendas
 * creating career portfolios
 
@@ -118,9 +118,9 @@ I believe meaningful work starts with a good mindset, strategy and preparation.
 
 [//]: ## <a id="testimonials"></a> Testimonials
 
-[//]: ## Work with me {#offer-all}
+## Work with me {#offer-all}
 
-[//]: Soon
+This section is still in preparation. Please check back soon.
 
 [//]: link to ai-research-environment:
 [//]: * wyzwanie: 5 dni do uporzadkowania: 11-15 stycznia: 5 times 39 PLN
