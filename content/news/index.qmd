@@ -3,16 +3,16 @@ title: "News"
 description: "News · Gosia Olejniczak"
 ---
 
-## Meetings
-
-*Recent update: Aug 2026*
-
-* Lunch-and-learn/Technical Cafe meetings @CeNT UW:
-
-* I am going to resuscitate the CompSciTools meetings - this time, in two-tier form:
-  * Technical Book Club
-  * AI-based research tools: monthly meetups + calendars
-
+[//]: ## Meetings
+[//]: 
+[//]: *Recent update: Aug 2026*
+[//]: 
+[//]: * Lunch-and-learn/Technical Cafe meetings @CeNT UW:
+[//]: 
+[//]: * I am going to resuscitate the CompSciTools meetings - this time, in two-tier form:
+[//]:   * Technical Book Club
+[//]:   * AI-based research tools: monthly meetups + calendars
+[//]: 
 [//]: Technical Book Club: link + calendar
 
 ## Open positions
